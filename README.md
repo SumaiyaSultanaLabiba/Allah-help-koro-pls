@@ -33,8 +33,10 @@ why we have chosen dask over other tools like Spark, Polars etc.(Justify Dask ov
 ## 5) find out the information 
 in all 3 files (shape, columns, contents, missing values, .describe() etc)
 
-## 6) clean the data 
+## 6) clean the data and add churn column
 (missing values, convert dtype of columns if required etc)
+
+churn means inactive for 30 days. 'Churn' column might be in 0/1 binary form.
 
 ## 7) choose sample 
 which we will use for the rest part (stratified sampling on entities might be an option)
