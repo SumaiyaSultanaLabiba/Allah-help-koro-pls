@@ -1,5 +1,9 @@
-# Allah-help-koro-pls
+# bKash presents NSECEC Cybernauts Datathon 2026
 
+Salam.  
+In this repository, I share my complete experience of participating in my very first Datathon. I am grateful to have joined a wonderful team, Signum, with one of the best team leaders and a supportive fellow. The journey was full of challenges, yet every time Allah guided us in miraculous ways — all praise belongs to Him.
+
+Here, you will find the entire workflow of our industrial‑scale Datathon, documented step by step.
 
 ## Challenge: 
 build a complete, production-grade churn prediction pipeline —not just a model.Every phase tests a distinct real-world engineering skill.
